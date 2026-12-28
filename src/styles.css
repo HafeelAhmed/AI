@@ -1,1 +1,382 @@
-body { margin: 0; background: #14181b; color: #e8ecea; }
+/* Colours come from the NEAT Creatures network view: green and red links, yellow active nodes. */
+:root {
+	--bg: #14181b;
+	--panel: #1c2226;
+	--line: #343d41;
+	--text: #e8ecea;
+	--muted: #a9b3af;
+	--green: #5fd37a;
+	--red: #f0716c;
+	--yellow: #f2c230;
+	color-scheme: dark;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font: 1.0625rem/1.65 "Schibsted Grotesk", system-ui, sans-serif;
+}
+
+.wrap {
+	width: min(68rem, 100% - 2.5rem);
+	margin-inline: auto;
+}
+
+h1,
+h2,
+h3 {
+	line-height: 1.2;
+	text-wrap: balance;
+}
+
+h1 {
+	margin: 0 0 1rem;
+	font-size: clamp(2rem, 1.4rem + 2.6vw, 3.1rem);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+h2 {
+	margin: 0 0 1rem;
+	font-size: 1.6rem;
+}
+
+h3 {
+	margin: 1.75rem 0 0.25rem;
+	font-size: 1.2rem;
+}
+
+p,
+dd,
+li {
+	max-width: 65ch;
+}
+
+p {
+	margin: 0 0 1rem;
+}
+
+a {
+	color: var(--green);
+	text-underline-offset: 0.2em;
+}
+
+a:hover {
+	text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+	outline: 3px solid var(--yellow);
+	outline-offset: 3px;
+}
+
+main {
+	padding-block: 3rem 4rem;
+}
+
+main:focus {
+	outline: none;
+}
+
+section {
+	margin-top: 3.5rem;
+}
+
+img,
+video {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+figure {
+	margin: 2rem 0 0;
+}
+
+figure img,
+figure video {
+	width: 100%;
+	border-radius: 6px;
+}
+
+figcaption {
+	margin-top: 0.75rem;
+	max-width: 65ch;
+	color: var(--muted);
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.muted {
+	color: var(--muted);
+}
+
+.lead {
+	font-size: 1.2rem;
+}
+
+.skip-link {
+	position: absolute;
+	left: 1rem;
+	top: -4rem;
+	padding: 0.5rem 1rem;
+	background: var(--yellow);
+	color: var(--bg);
+}
+
+.skip-link:focus {
+	top: 1rem;
+}
+
+.site-header {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 2rem;
+	padding-block: 1rem;
+	border-bottom: 1px solid var(--line);
+}
+
+.site-header a {
+	display: inline-block;
+	padding-block: 0.6rem;
+	color: var(--text);
+	text-decoration: none;
+}
+
+.site-header nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 1.5rem;
+}
+
+.site-header a:hover,
+.site-header nav a.active {
+	text-decoration: underline;
+	text-decoration-color: var(--green);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.4em;
+}
+
+.site-name {
+	font-weight: 700;
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 1rem 1.5rem;
+	margin-block: 1.75rem;
+}
+
+.button {
+	padding: 0.7rem 1.2rem;
+	border-radius: 6px;
+	background: var(--green);
+	color: var(--bg);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.button:hover {
+	background: var(--text);
+}
+
+.hero {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: center;
+	gap: 3rem;
+	margin-top: 0;
+}
+
+.hero figure {
+	margin: 0;
+}
+
+.table-scroll {
+	overflow-x: auto;
+	margin-bottom: 1rem;
+}
+
+table {
+	width: 100%;
+	min-width: 40rem;
+	border-collapse: collapse;
+	line-height: 1.45;
+}
+
+th,
+td {
+	padding: 0.8rem 1.25rem 0.8rem 0;
+	border-bottom: 1px solid var(--line);
+	text-align: left;
+	vertical-align: top;
+}
+
+th {
+	color: var(--muted);
+	font-weight: 500;
+}
+
+td:last-child {
+	font-weight: 600;
+}
+
+.project-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.project-list li {
+	position: relative;
+	display: grid;
+	grid-template-columns: 5fr 6fr;
+	align-items: center;
+	gap: 2.5rem;
+	max-width: none;
+	padding-block: 2rem;
+	border-top: 1px solid var(--line);
+}
+
+.project-list li img {
+	border-radius: 6px;
+}
+
+.project-list h2,
+.project-list h3 {
+	margin: 0 0 0.5rem;
+	font-size: 1.5rem;
+}
+
+/* Makes the whole row clickable while screen readers get one short link. */
+.project-list a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+
+.project-list p {
+	margin-bottom: 0.6rem;
+}
+
+.headline {
+	font-weight: 600;
+}
+
+article section > p,
+article section > ul {
+	font-size: 1.0625rem;
+}
+
+article li + li {
+	margin-top: 0.6rem;
+}
+
+dl {
+	margin: 0;
+}
+
+dl > div {
+	display: grid;
+	grid-template-columns: 13rem 1fr;
+	gap: 0.25rem 2rem;
+	padding-block: 0.9rem;
+	border-top: 1px solid var(--line);
+}
+
+dt {
+	font-weight: 600;
+}
+
+dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+	gap: 0 2rem;
+	margin-block: 1rem 3rem;
+}
+
+.publication {
+	padding: 1.75rem 2rem;
+	border-radius: 6px;
+	background: var(--panel);
+}
+
+.publication p:last-child {
+	margin: 0;
+}
+
+.site-footer {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 2rem;
+	padding-block: 1.5rem;
+	border-top: 1px solid var(--line);
+	color: var(--muted);
+}
+
+.site-footer a {
+	display: inline-block;
+	margin-right: 1.25rem;
+	padding-block: 0.25rem;
+}
+
+@media (max-width: 48rem) {
+	/* Tables become stacked rows, so the result is never off-screen. */
+	table {
+		min-width: 0;
+	}
+
+	thead {
+		display: none;
+	}
+
+	tr {
+		display: block;
+		padding-block: 0.8rem;
+		border-bottom: 1px solid var(--line);
+	}
+
+	td {
+		display: block;
+		padding: 0.15rem 0;
+		border: 0;
+	}
+
+	td::before {
+		content: attr(data-label) ": ";
+		color: var(--muted);
+		font-weight: 400;
+	}
+
+	.hero,
+	.project-list li,
+	dl > div {
+		grid-template-columns: 1fr;
+	}
+
+	.project-list li {
+		gap: 1.25rem;
+	}
+
+	main {
+		padding-block: 2rem 3rem;
+	}
+
+	.publication {
+		padding: 1.25rem;
+	}
+}
