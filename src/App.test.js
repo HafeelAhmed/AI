@@ -39,6 +39,7 @@ test.each(["/nope", "/projects/nope/"])("%s shows the not-found page", (url) => 
 
 test("the only link to the first portfolio is the intended one", () => {
 	const { container } = open("/");
+	expect(screen.getByRole("link", { name: "Game Dev portfolio" })).toHaveAttribute("href", PERSON.gamePortfolio);
 	const links = [...container.querySelectorAll('[href*="Portfolio"]')];
 	links.forEach((a) => expect(a).toHaveAttribute("href", PERSON.gamePortfolio));
 });

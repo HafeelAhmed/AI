@@ -32,6 +32,13 @@ const Layout = () => {
 							{label}
 						</NavLink>
 					))}
+					<a
+						className="game-button"
+						href={PERSON.gamePortfolio}
+						aria-label="Game Dev portfolio"
+					>
+						Game Dev
+					</a>
 				</nav>
 			</header>
 			<main id="content" tabIndex={-1} className="wrap">

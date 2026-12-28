@@ -14,4 +14,4 @@ npm run deploy   # builds and publishes to the gh-pages branch
 
 The build needs Chrome or Edge for pre-rendering. Set `PRERENDER_BROWSER` if it isn't found.
 
-The font is Schibsted Grotesk (SIL Open Font License 1.1).
+The fonts are Schibsted Grotesk and Pixelify Sans (SIL Open Font License 1.1).
