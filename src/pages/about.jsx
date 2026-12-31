@@ -5,10 +5,10 @@ import Publication from "../components/publication";
 import { PERSON } from "../data/person";
 
 const SKILLS = [
-	["AI and machine learning", "RAG, LLM agents, fine-tuning, NEAT and rtNEAT, evolutionary algorithms, evaluation on held-out data"],
-	["Languages", "C++17, C++20, Java, Python, JavaScript (ES6+), HTML, CSS"],
-	["Engineering practice", "GPU compute with OpenCL, modular library design, unit testing, debugging, profiling"],
-	["Web", "React, React Router, Node.js, Puppeteer, GitHub Pages"],
+	["AI and machine learning", "RAG, LLM agents and tool calling, fine-tuning, embeddings, PyTorch, ONNX Runtime, evaluation on held-out data, NEAT and rtNEAT, evolutionary algorithms"],
+	["Languages", "C++17, C++20, Python, JavaScript (ES6+), HTML, CSS, also Java"],
+	["Engineering practice", "AI-assisted development, unit testing, debugging, profiling, GPU compute with OpenCL"],
+	["Backend and web", "FastAPI, SQLite, WebAssembly, React, Node.js"],
 	["Tools", "Git, Unreal Engine 5, raylib, Dear ImGui, ImPlot, Diversion"],
 ];
 
@@ -56,7 +56,7 @@ const About = () => (
 
 		<section>
 			<h2>Experience</h2>
-			<h3>Game Developer, Part of You, TeamSometimesY</h3>
+			<h3>Game Developer (Contract), Part of You, TeamSometimesY</h3>
 			<p className="muted">June 2026 to present</p>
 			<p>
 				I maintain and extend Blueprint systems in an Unreal Engine 5 project,

@@ -239,7 +239,7 @@ export const PROJECTS = [
 		title: "NEAT Creatures",
 		status: "In progress, started December 2026",
 		summary:
-			"NEAT written in C++17 from the original paper. Evolution decides how many neurons a network has and how they connect.",
+			"An implementation of NEAT in C++17, based on the original paper. Evolution decides how many neurons a network has and how they connect.",
 		headline: "Solves XOR in 100 of 100 runs",
 		tech: ["C++17", "NEAT and rtNEAT", "Novelty search", "HyperNEAT", "Dear ImGui", "ImPlot", "OpenGL 3"],
 		image: {
@@ -255,7 +255,7 @@ export const PROJECTS = [
 		},
 		problem: [
 			"In my earlier simulations the brain had a fixed shape, and evolution only changed the weights. I had to choose the number of neurons before I knew what the task needed.",
-			"NEAT (NeuroEvolution of Augmenting Topologies) evolves the shape as well. I wanted a version written from the paper and checked against the published numbers, to see what makes a brain grow.",
+			"NEAT (NeuroEvolution of Augmenting Topologies) evolves the shape as well. I wanted a version based on the paper and checked against the published numbers, to see what makes a brain grow.",
 		],
 		approach: [
 			"The core came first, with no ML libraries, and was tested on XOR, the benchmark from the original paper. Harder settings followed: a maze that misleads ordinary fitness scores, a predator and prey ecosystem, a HyperNEAT vision task, and hide and seek between two evolving teams.",
@@ -322,7 +322,7 @@ export const PROJECTS = [
 			"The first versions barely learned anything, so most of the work went into finding out why.",
 		],
 		approach: [
-			"Neuroevolution only needs a score at the end of a life. That made it possible to write the network and its forward pass from scratch, without ML libraries.",
+			"Neuroevolution only needs a score at the end of a life. So the network and its forward pass need no ML libraries.",
 			"To find out why training stalled, every action was logged. Most \"idle\" ticks turned out to be failed actions, such as walking into a wall or into food. After that, walking into food ate it, idling cost energy, and each episode started from the 10 best brains instead of one.",
 			"The actions were also cut from 13 to 7, and 12 mutation settings were tested. The original mutation strength of 0.3 scrambled the network, so it was lowered to 0.05.",
 		],
