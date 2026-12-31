@@ -8,12 +8,11 @@ const Projects = () => (
 		<Seo
 			title="Projects"
 			path="/projects/"
-			description="Machine learning projects by Hafeel Ahmed: NEAT in C++, an artificial-life simulation with a GPU backend, and evolved neural networks in Unreal Engine 5."
+			description="AI projects by Hafeel Ahmed: a UAE labour law assistant, an invoice-checking agent, an Arabic text classifier, a construction safety detector and neural networks trained by evolution."
 		/>
 		<h1>Projects</h1>
 		<p className="lead">
-			All three train neural networks with evolution, and I wrote the networks
-			and the training code without ML libraries.
+			Each page shows what was measured and what doesn't work yet.
 		</p>
 		<ProjectList />
 	</>

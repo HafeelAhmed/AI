@@ -34,14 +34,16 @@ const Contact = () => (
 					<a href={PERSON.github}>github.com/HafeelAhmed</a>
 				</dd>
 			</div>
-			<div>
-				<dt>Resume</dt>
-				<dd>
-					<a href={PERSON.resume} download>
-						Download the PDF
-					</a>
-				</dd>
-			</div>
+			{PERSON.resume && (
+				<div>
+					<dt>Resume</dt>
+					<dd>
+						<a href={PERSON.resume} download>
+							Download the PDF
+						</a>
+					</dd>
+				</div>
+			)}
 		</dl>
 	</>
 );

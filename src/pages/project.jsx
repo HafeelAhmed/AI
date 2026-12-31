@@ -14,6 +14,7 @@ const Figure = ({ image }) => (
 			width={image.width}
 			height={image.height}
 			loading="lazy"
+			style={{ maxWidth: image.width }}
 		/>
 		<figcaption>{image.caption}</figcaption>
 	</figure>
@@ -39,36 +40,47 @@ const Project = () => {
 			<p className="muted">{p.status}</p>
 			<h1>{p.title}</h1>
 			<p className="lead">{p.summary}</p>
-			{p.code && (
+			{(p.live || p.code) && (
 				<p className="actions">
-					<a className="button" href={p.code}>
-						Source code on GitHub
-					</a>
+					{p.live && (
+						<a className="button" href={p.live}>
+							Try it live
+						</a>
+					)}
+					{p.code && (
+						<a className={p.live ? undefined : "button"} href={p.code}>
+							Source code on GitHub
+						</a>
+					)}
 				</p>
 			)}
 
-			<figure>
-				<video
-					key={p.slug}
-					src={p.video.src}
-					poster={p.image.src}
-					width={p.video.width}
-					height={p.video.height}
-					aria-label={`${p.title} demo, no sound`}
-					controls
-					muted
-					playsInline
-					preload="none"
-				/>
-				<figcaption>{p.video.caption}</figcaption>
-			</figure>
+			{p.video ? (
+				<figure>
+					<video
+						key={p.slug}
+						src={p.video.src}
+						poster={p.image.src}
+						width={p.video.width}
+						height={p.video.height}
+						aria-label={`${p.title} demo, no sound`}
+						controls
+						muted
+						playsInline
+						preload="none"
+					/>
+					<figcaption>{p.video.caption}</figcaption>
+				</figure>
+			) : (
+				<Figure image={p.demo} />
+			)}
 
 			<section>
 				<h2>The problem</h2>
 				{paragraphs(p.problem)}
 			</section>
 			<section>
-				<h2>My approach</h2>
+				<h2>Approach</h2>
 				{paragraphs(p.approach)}
 			</section>
 			<section>
@@ -82,11 +94,13 @@ const Project = () => {
 					))}
 				</dl>
 			</section>
-			<div className="gallery">
-				{p.gallery.map((image) => (
-					<Figure key={image.src} image={image} />
-				))}
-			</div>
+			{p.gallery && (
+				<div className="gallery">
+					{p.gallery.map((image) => (
+						<Figure key={image.src} image={image} />
+					))}
+				</div>
+			)}
 			<section>
 				<h2>Results</h2>
 				<Table label={`${p.title} results`} {...p.results} />
@@ -103,9 +117,16 @@ const Project = () => {
 			<section>
 				<h2>Tech</h2>
 				<p>{p.tech.join(", ")}</p>
+				<p>{p.credit}</p>
+				{p.source && (
+					<p>
+						<a href={p.source.url}>{p.source.text}</a>
+					</p>
+				)}
 			</section>
 			<p>
-				Next project: <Link to={`/projects/${next.slug}/`}>{next.title}</Link>
+				Next project:{" "}
+				<Link to={`/projects/${next.slug}/`}>{next.title}</Link>
 			</p>
 		</article>
 	);

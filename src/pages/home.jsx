@@ -8,23 +8,26 @@ import Table from "../components/table";
 import { PERSON } from "../data/person";
 
 const RESULTS = [
-	["NEAT Creatures", "XOR, 100 runs", "Paper: 32 generations on average", "100 solved, 43.5 generations on average"],
+	["UAE Labour Law Assistant", "30 answerable questions, automatic score", "Keyword search: 21 correct", "Embedding search: 25 correct"],
+	["Invoice-Checking Agent", "35 letters in a new layout", "Fixed rules: 8 right decisions", "Agent: 33 right decisions"],
+	["Arabic Message Classifier", "Saudi dialect, not in training", "Baseline: 0.726 macro F1", "Fine-tuned model: 0.755 macro F1"],
+	["Construction Safety Detector", "Bare heads found, box by box, 258 real photos", "Baseline: 5%", "Detector: 63% (its page marks 59% of the people)"],
 	["NEAT Creatures", "Deceptive maze, 20 seeds", "Fitness-based search: 0 solved", "Novelty search: 7 solved"],
 	["Grid Evolution", "Survival, 10 unseen seeds", "Random brains: 386 ticks", "Trained brains: 5,000 ticks (the cap)"],
-	["Grid Evolution", "Speed, 8,000 creatures", "One CPU thread: 15 ticks per second", "GPU: 111 ticks per second"],
 	["Life Simulator", "Food eaten, 8 unseen seeds", "Random brains: 2,219", "Trained brains: 3,780"],
+	["Matching Engine (not AI)", "Mean time per command", "std::map version: 94.4 ns", "This version: 12.5 ns"],
 ];
 
 const Home = () => (
 	<>
 		<Seo
 			path="/"
-			description="Hafeel Ahmed is a software engineer in Dubai who writes neural networks and neuroevolution algorithms from scratch in C++ and tests them on unseen seeds."
+			description="Hafeel Ahmed is a software engineer in Dubai with AI projects from Arabic language tools to neural networks trained by evolution, each with measured results."
 			jsonLd={personJsonLd}
 		/>
 		<section className="hero">
 			<div>
-				<h1>I write neural networks from scratch and measure what they learn</h1>
+				<h1>AI projects with measured results</h1>
 				<p className="lead">
 					I'm Hafeel Ahmed, a computer science graduate in Dubai with a
 					specialization in AI and machine learning. I'm looking for an
@@ -34,9 +37,11 @@ const Home = () => (
 					<Link className="button" to="/projects/">
 						See the projects
 					</Link>
-					<a href={PERSON.resume} download>
-						Download resume (PDF)
-					</a>
+					{PERSON.resume && (
+						<a href={PERSON.resume} download>
+							Download resume (PDF)
+						</a>
+					)}
 				</p>
 			</div>
 			<figure>
@@ -57,7 +62,7 @@ const Home = () => (
 		<section>
 			<h2>Measured results</h2>
 			<Table
-				label="Measured results"
+				label="Measured results by project"
 				head={["Project", "Test", "Compared with", "Result"]}
 				rows={RESULTS}
 			/>
