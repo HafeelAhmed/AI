@@ -8,7 +8,6 @@ import Table from "../components/table";
 import { PERSON } from "../data/person";
 
 const RESULTS = [
-	["UAE Labour Law Assistant", "30 answerable questions, automatic score", "Keyword search: 21 correct", "Embedding search: 25 correct"],
 	["Invoice-Checking Agent", "35 letters in a new layout", "Fixed rules: 8 right decisions", "Agent: 33 right decisions"],
 	["Arabic Message Classifier", "Saudi dialect, not in training", "Baseline: 0.726 macro F1", "Fine-tuned model: 0.755 macro F1"],
 	["Construction Safety Detector", "Bare heads found, box by box, 258 real photos", "Baseline: 5%", "Detector: 63% (its page marks 59% of the people)"],

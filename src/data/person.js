@@ -4,9 +4,8 @@ export const PERSON = {
 	github: "https://github.com/HafeelAhmed",
 	linkedin: "https://www.linkedin.com/in/hafeel-ahmed-43a611243/",
 	gamePortfolio: "https://hafeelahmed.github.io/Portfolio/",
-	// No resume is linked right now. To link one, add the PDF to public/ and set this to
-	// `${process.env.PUBLIC_URL}/Hafeel_Ahmed_Resume.pdf`.
-	resume: null,
+	// The version without the phone number. null hides every resume link.
+	resume: `${process.env.PUBLIC_URL}/Hafeel_Ahmed_Resume.pdf`,
 };
 
 export const PAPER = {

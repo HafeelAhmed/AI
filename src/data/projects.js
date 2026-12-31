@@ -24,7 +24,7 @@ export const PROJECTS = [
 		status: "December 2026",
 		summary:
 			"Answers questions about UAE labour law in Arabic or English, shows the article behind each answer, and refuses when the law doesn't cover the question.",
-		headline: "24 of 30 answerable test questions answered correctly",
+		headline: "Answers in Arabic and English, and cites the article",
 		tech: ["Python", "RAG", "Local LLM (qwen3.5:4b)", "Multilingual embeddings", "FastAPI", "SQLite", "C++"],
 		image: { src: `${IMG}/labour-law-answer.webp`, width: 780, height: 488 },
 		demo: {
@@ -60,7 +60,7 @@ export const PROJECTS = [
 			],
 		},
 		resultsNote:
-			"A separate review of the 30 embedding answers, not confirmed by a person, counted 24 as correct, so the headline uses the lower number. The keyword answers weren't reviewed this way. A typical answer took 6.2 seconds on a laptop graphics card.",
+			"A separate review of the 30 embedding answers, not confirmed by a person, counted 24 as correct instead of 25. The keyword answers weren't reviewed this way. A typical answer took 6.2 seconds on a laptop graphics card.",
 		limitations: [
 			"The test questions were drafted for this project, and no person has checked them.",
 			"With 40 questions, the test doesn't prove that one search method is better than the other.",
