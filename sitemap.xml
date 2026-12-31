@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hafeelahmed.github.io/AI/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/projects/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/about/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/contact/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/projects/neat-creatures/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/projects/grid-evolution/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hafeelahmed.github.io/AI/projects/life-simulator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/about/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/contact/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/uae-labour-law/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/invoice-agent/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/arabic-classifier/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/safety-detector/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/neat-creatures/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/grid-evolution/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/life-simulator/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hafeelahmed.github.io/AI/projects/matching-engine/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

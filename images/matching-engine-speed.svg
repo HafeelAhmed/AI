@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Segoe UI, system-ui, sans-serif" fill="#e8ecea">
+	<title>Mean time per command: 12.5 ns for this order book, 94.4 ns for the std::map version</title>
+	<rect width="1200" height="640" fill="#1c2226"/>
+	<text x="70" y="95" font-size="42" font-weight="600">Mean time per command</text>
+	<text x="70" y="142" font-size="28" fill="#a9b3af">Nanoseconds, lower is better</text>
+	<!-- 9 px per nanosecond, from x = 70 -->
+	<text x="70" y="235" font-size="32">This order book</text>
+	<path d="M70 255h108.5a4 4 0 0 1 4 4v48a4 4 0 0 1-4 4H70z" fill="#5fd37a"/>
+	<path d="M179.8 283H215.2M179.8 273v20M215.2 273v20" stroke="#e8ecea" stroke-width="3"/>
+	<text x="240" y="296" font-size="38" font-weight="600">12.5 ns</text>
+	<text x="70" y="400" font-size="32">Simple version with std::map</text>
+	<path d="M70 420h845.6a4 4 0 0 1 4 4v48a4 4 0 0 1-4 4H70z" fill="#7d8a86"/>
+	<path d="M905.2 448H952.9M905.2 438v20M952.9 438v20" stroke="#e8ecea" stroke-width="3"/>
+	<text x="978" y="461" font-size="38" font-weight="600">94.4 ns</text>
+	<path d="M70 245v241" stroke="#a9b3af" stroke-width="2"/>
+	<text x="70" y="570" font-size="26" fill="#a9b3af">Bars: median of 10 runs. Thin lines: lowest and highest run.</text>
+</svg>
